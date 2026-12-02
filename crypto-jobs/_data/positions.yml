@@ -3454,3 +3454,132 @@
     seeking excellent researchers in design, analysis, implementation and/or application
     aspects of PQC and related areas, and will offer internationally competitive sal
   source: iacr
+
+# ---------------- AUTO-APPENDED from IACR jobs board (2026-12-02) ----------------
+- name: Google LLC
+  role: Senior Silicon Security Engineer
+  type: postdoc
+  region: remote
+  country: ''
+  institution: Google LLC
+  link: https://iacr.org/jobs/item/4331
+  deadline: rolling
+  posted: '2026-12-01'
+  added: '2026-12-02'
+  area:
+  - mpc
+  status: open
+  note: In this role, you will work on open source silicon of the fundamental root
+    of trust designs which form the basis of data center security - Caliptra and OpenTitan.
+    You will engage in a range of silicon engineering efforts with a strong secur
+  source: iacr
+- name: Silence Laboratories; United States (US office or remote
+  role: Cryptography Architect (MPC and Threshold Signatures)
+  type: phd
+  region: north_america
+  country: US time zones)
+  institution: Silence Laboratories; United States (US office or remote
+  link: https://iacr.org/jobs/item/4330
+  deadline: rolling
+  posted: '2026-11-30'
+  added: '2026-12-02'
+  area:
+  - mpc
+  - zk
+  - pqc
+  - blockchain
+  status: open
+  note: Silence Laboratories builds cryptographic infrastructure for banks, payment
+    networks and digital asset custodians. Our MPC, threshold signature and zero-knowledge
+    protocols run in production, and our DKLs23 implementation is open source. We
+  source: iacr
+- name: University College Cork (UCC)
+  role: Funded PhD Positions in Cryptography and Privacy for AI
+  type: phd
+  region: europe
+  country: Ireland
+  institution: University College Cork (UCC)
+  link: https://iacr.org/jobs/item/4329
+  deadline: rolling
+  posted: '2026-11-26'
+  added: '2026-12-02'
+  area:
+  - mpc
+  - fhe
+  - ppml
+  status: open
+  note: 'The Security Research Group at University College Cork (UCC), Ireland, invites
+    expressions of interest from highly motivated candidates for one, potentially
+    two, funded PhD positions in cryptography and privacy for artificial intelligence, '
+  source: iacr
+- name: Mohammed VI polytechnic University
+  role: Postdoctoral position in Blockchain and IoT Security
+  type: postdoc
+  region: africa
+  country: ''
+  institution: Mohammed VI polytechnic University
+  link: https://iacr.org/jobs/item/4327
+  deadline: rolling
+  posted: '2026-11-25'
+  added: '2026-12-02'
+  area:
+  - blockchain
+  status: open
+  note: The College of Computing at Mohammed VI Polytechnic University (UM6P), Benguerir,
+    Morocco, is currently looking for motivated and talented Postdoctoral researcher
+    in the area of Blockchain and IoT Security. The successful candidates will pr
+  source: iacr
+- name: Max Planck Institute for Security and Privacy (MPI-SP)
+  role: International PhD Opportunities in Security and Privacy
+  type: faculty
+  region: europe
+  country: ''
+  institution: Max Planck Institute for Security and Privacy (MPI-SP)
+  link: https://iacr.org/jobs/item/4326
+  deadline: rolling
+  posted: '2026-11-25'
+  added: '2026-12-02'
+  area:
+  - pqc
+  status: open
+  note: Shape the Future of Digital Security and Privacy The International Max Planck
+    Research School (IMPRS) for Privacy-Enhancing Technologies for the Digital Society,
+    a joint initiative of the Max Planck Institute for Security and Privacy (MPI-S
+  source: iacr
+- name: King's College London
+  role: Postdoc in Lattice-Based Cryptography
+  type: postdoc
+  region: remote
+  country: ''
+  institution: King's College London
+  link: https://iacr.org/jobs/item/4325
+  deadline: rolling
+  posted: '2026-11-25'
+  added: '2026-12-02'
+  area:
+  - pqc
+  - lattice
+  status: open
+  note: We are recruiting a postdoc to work with us on “practical advanced post-quantum
+    cryptography from lattices”. The precise nature of the work is quite flexible
+    within the area of lattice-based cryptography. This is an 18-month fixed-term
+    posi
+  source: iacr
+- name: Graz University of Technology
+  role: PhD researcher
+  type: phd
+  region: europe
+  country: ''
+  institution: Graz University of Technology
+  link: https://iacr.org/jobs/item/4324
+  deadline: rolling
+  posted: '2026-11-25'
+  added: '2026-12-02'
+  area:
+  - hardware
+  - side_channel
+  status: open
+  note: Join our Cryptographic Engineering research team at the Technical University
+    of Graz (TU Graz) in Austria! We are seeking one PhD researcher. You will contribute
+    to advancing the implementation security of cryptography. The Cryptographic En
+  source: iacr
