@@ -3583,3 +3583,135 @@
     of Graz (TU Graz) in Austria! We are seeking one PhD researcher. You will contribute
     to advancing the implementation security of cryptography. The Cryptographic En
   source: iacr
+
+# ---------------- AUTO-APPENDED from IACR jobs board (2026-12-15) ----------------
+- name: Umeå University
+  role: Postdoctoral Fellowship in Computer-Aided Cryptology, with Focus on Symmetric
+    Cryptology
+  type: postdoc
+  region: remote
+  country: Swedensity
+  institution: Umeå University
+  link: https://iacr.org/jobs/item/4338
+  deadline: rolling
+  posted: '2026-12-11'
+  added: '2026-12-15'
+  area:
+  - symmetric
+  - formal_methods
+  status: open
+  note: The project focuses on research in computer-aided symmetric cryptology. This
+    includes developing and evaluating formal methods, and applying them to new and
+    existing primitives, constructions and protocols. The research group works mainly
+    o
+  source: iacr
+- name: Universitat Rovira i Virgili
+  role: Tenure-eligible Lecturer Position in Cryptography
+  type: faculty
+  region: europe
+  country: ''
+  institution: Universitat Rovira i Virgili
+  link: https://iacr.org/jobs/item/4337
+  deadline: rolling
+  posted: '2026-12-10'
+  added: '2026-12-15'
+  area:
+  - mpc
+  status: open
+  note: The Department of Computer Engineering and Mathematics at Universitat Rovira
+    i Virgili (URV) offers a full-time tenure-eligible lecturer position under the
+    Serra Húnter Programme. The position is in the Mathematics section of the department
+  source: iacr
+- name: Mohamed bin Zayed University of Artificial Intelligence
+  role: PhD and Postdoctoral Positions at the Center for Secure Agentic Control, MBZUAI
+  type: postdoc
+  region: middle_east
+  country: UAE
+  institution: Mohamed bin Zayed University of Artificial Intelligence
+  link: https://iacr.org/jobs/item/4336
+  deadline: rolling
+  posted: '2026-12-09'
+  added: '2026-12-15'
+  area:
+  - formal_methods
+  status: open
+  note: The Center for Secure Agentic Control (CSAC) is a newly established research
+    center at MBZUAI dedicated to the security and control of autonomous AI agents.
+    Individuals, organizations, and governments are rapidly adopting AI agents to
+    act o
+  source: iacr
+- name: Momentum 1.0
+  role: Silicon and Embedded Systems Engineers
+  type: postdoc
+  region: europe
+  country: Queen's University Belfast
+  institution: Momentum 1.0
+  link: https://iacr.org/jobs/item/4335
+  deadline: rolling
+  posted: '2026-12-07'
+  added: '2026-12-15'
+  area:
+  - hardware
+  status: open
+  note: Momentum 1.0 is recruiting engineers to build proof-of-concept demonstrators
+    and prototypes with industrial partners, drawing on research from its sectoral
+    Hubs and affiliated research groups including the Centre for Secure Information
+    Tech
+  source: iacr
+- name: Chalmers University of Technology
+  role: PhD Student (Foundations of Cryptography and/or Formal Methods for Cryptography)
+  type: phd
+  region: remote
+  country: ''
+  institution: Chalmers University of Technology
+  link: https://iacr.org/jobs/item/4334
+  deadline: rolling
+  posted: '2026-12-03'
+  added: '2026-12-15'
+  area:
+  - formal_methods
+  status: open
+  note: 'Depending on the interests of the applicant, possible research topics include
+    fine-grained and bounded space cryptography, realization of idealized models,
+    and similar topics in foundational cryptography as well as work on the intersection '
+  source: iacr
+- name: University of Surrey; Guildford
+  role: PhD student
+  type: phd
+  region: europe
+  country: United Kingdom
+  institution: University of Surrey; Guildford
+  link: https://iacr.org/jobs/item/4333
+  deadline: rolling
+  posted: '2026-12-02'
+  added: '2026-12-15'
+  area:
+  - mpc
+  - fhe
+  - pqc
+  - lattice
+  - symmetric
+  status: open
+  note: 'This studentship will investigate cryptographic problems faced when designing
+    advanced end-to-end encrypted storage functionalities, resistant to quantum computing
+    attacks. The Surrey Centre for Cyber Security, at the University of Surrey, '
+  source: iacr
+- name: University of Surrey
+  role: Research Fellow
+  type: research_scientist
+  region: europe
+  country: UK
+  institution: University of Surrey
+  link: https://iacr.org/jobs/item/4332
+  deadline: rolling
+  posted: '2026-12-02'
+  added: '2026-12-15'
+  area:
+  - zk
+  - pqc
+  - hardware
+  status: open
+  note: We are recruiting a Research Fellow in Applied Cryptography and Trusted Computing
+    at the University of Surrey, and I would be grateful if you could pass this on
+    to anyone who may be interested and circulate it more widely as you see fit. Th
+  source: iacr
