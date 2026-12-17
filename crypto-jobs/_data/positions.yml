@@ -3715,3 +3715,40 @@
     at the University of Surrey, and I would be grateful if you could pass this on
     to anyone who may be interested and circulate it more widely as you see fit. Th
   source: iacr
+
+# ---------------- AUTO-APPENDED from IACR jobs board (2026-12-17) ----------------
+- name: Microsoft Research
+  role: Principal Researcher - Cryptography
+  type: postdoc
+  region: remote
+  country: ''
+  institution: Microsoft Research
+  link: https://iacr.org/jobs/item/4341
+  deadline: rolling
+  posted: '2026-12-17'
+  added: '2026-12-17'
+  area:
+  - formal_methods
+  status: open
+  note: Imagine your cryptography research protecting millions of people within months,
+    not decades. Microsoft Research’s Catalyst Lab (CatLab) pursues mathematically
+    grounded research and development that directly influences Microsoft products
+    and
+  source: iacr
+- name: University of St.Gallen (HSG)
+  role: Postdoc in the Cybersecurity and Applied Cryptography
+  type: postdoc
+  region: europe
+  country: Switzerland
+  institution: University of St.Gallen (HSG)
+  link: https://iacr.org/jobs/item/4339
+  deadline: rolling
+  posted: '2026-12-15'
+  added: '2026-12-17'
+  area:
+  - mpc
+  status: open
+  note: 'The Cybersecurity and Applied Cryptography group led by Prof. Katerina Mitrokotsa
+    at the University of St.Gallen (HSG) is looking for strong postdoctoral candidates
+    who would like to apply for a Great Minds Postdoctoral Fellowship , hosted '
+  source: iacr
