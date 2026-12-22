@@ -3752,3 +3752,76 @@
     at the University of St.Gallen (HSG) is looking for strong postdoctoral candidates
     who would like to apply for a Great Minds Postdoctoral Fellowship , hosted '
   source: iacr
+
+# ---------------- AUTO-APPENDED from IACR jobs board (2026-12-22) ----------------
+- name: VIT Vellore
+  role: JRF and Project Associate in Post Quantum Cryptography
+  type: postdoc
+  region: remote
+  country: ''
+  institution: VIT Vellore
+  link: https://iacr.org/jobs/item/4345
+  deadline: rolling
+  posted: '2026-12-20'
+  added: '2026-12-22'
+  area:
+  - pqc
+  status: open
+  note: 'Dear All, There are openings for DRDO project on Post Quantum Cryptography
+    for three years at VIT Vellore in Quantum AI Dept. One vacancy is for JRF and
+    other is for Project Associate. The desirable quantifications are: JRF (M.Tech/
+    M.Sc. M'
+  source: iacr
+- name: University of Stavanger
+  role: PhD Fellowship in Quantum-Enhanced Security and Privacy in Distributed Systems
+  type: phd
+  region: remote
+  country: Norwa
+  institution: University of Stavanger
+  link: https://iacr.org/jobs/item/4344
+  deadline: rolling
+  posted: '2026-12-19'
+  added: '2026-12-22'
+  area:
+  - mpc
+  status: open
+  note: The University of Stavanger invites applications for a salaried PhD fellowship
+    in quantum security and privacy, starting in spring 2027. How can several parties
+    carry out a quantum computation while keeping their inputs private? How can a
+    c
+  source: iacr
+- name: Institute of Science and Technology Austria (ISTA)
+  role: PhD and Postdoc Positions at the intersection of Cryptography and Algorithms
+  type: postdoc
+  region: europe
+  country: Austria
+  institution: Institute of Science and Technology Austria (ISTA)
+  link: https://iacr.org/jobs/item/4343
+  deadline: rolling
+  posted: '2026-12-18'
+  added: '2026-12-22'
+  area:
+  - mpc
+  status: open
+  note: The Cryptography Group at ISTA, led by Krzysztof Pietrzak, is looking for
+    a PhD student and a postdoctoral researcher interested in research at the intersection
+    of algorithms and cryptography. Both positions are part of TIDAL, an FWF-funded
+  source: iacr
+- name: KU Leuven COSIC
+  role: PhD Position in Symmetric Cryptography
+  type: phd
+  region: europe
+  country: ''
+  institution: KU Leuven COSIC
+  link: https://iacr.org/jobs/item/4342
+  deadline: rolling
+  posted: '2026-12-18'
+  added: '2026-12-22'
+  area:
+  - symmetric
+  status: open
+  note: 'COSIC is looking for a PhD candidate in symmetric cryptography to work on
+    the project RECRYPT: Reshaping the Security Analysis of Symmetric Cryptography.
+    In the wake of rising global insecurity, public and private infrastructure face
+    increa'
+  source: iacr
